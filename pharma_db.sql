@@ -43,7 +43,7 @@ CREATE TABLE trial_approval_body (
 )
 ;
 -- create a link table between employee and approval body
--- because the employee is submitting the application to the approval body
+-- because the employee id is submitting the application to the approval body
 CREATE TABLE employee_approval_body (
     EmployeeID INT NOT NULL,
     ApprovalBodyID INT NOT NULL,
