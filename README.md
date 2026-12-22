@@ -1,7 +1,7 @@
 # Pharmaceutical R&D Data Modeling & SQL Implementation 
 
 ## **Overview**
-This project focuses on the end-to-end database design and characterization for a pharmaceutical leader. The goal was to build a robust system capable of tracking the complex lifecycle of drug development-from the initial research phase and clinical trials to regulatory approval and commercialization.
+This project focuses on the end-to-end database design and characterization for a simulated pharmaceutical company. The goal was to build a robust system capable of tracking the complex lifecycle of drug development-from the initial research phase and clinical trials to regulatory approval and commercialization.
 
 ## **Business Logic & Requirements**
 The model simulates the production of high-stakes medications (e.g., Lamotrigine) and manages the data flow across multiple departments, including Research, Pharmacy, Marketing, and Sales. 
@@ -22,7 +22,7 @@ Developed a comprehensive **Entity-Relationship Diagram (ERD)** to define entiti
 
 
 ### **2. SQL Engineering**
-Implemented the relational schema using **MariaDB/MySQL**. Key technical features include:
+Implemented the relational schema using **SQLite**. Key technical features include:
 * **DDL (Data Definition Language):** Creating tables for employees, trials, and approval bodies, including complex junction tables for many-to-many relationships.
 * **Advanced Querying:**
     * **Joins:** Utilizing `INNER JOIN` and `LEFT OUTER JOIN` to connect employees with their respective trials and track approval statuses.
@@ -31,5 +31,5 @@ Implemented the relational schema using **MariaDB/MySQL**. Key technical feature
 
 ## **Tech Stack**
 * **Database Design:** ERD (Entity-Relationship Modeling)
-* **Tools:** DBeaver, MariaDB/MySQL
+* **Tools:** DBeaver, SQLite
 * **Languages:** SQL
